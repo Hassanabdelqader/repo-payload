@@ -1,0 +1,61 @@
+{
+  "name": "multi-tenant-platform",
+  "version": "1.0.0",
+  "description": "Multi-tenant platform (landing / CMS / e-commerce) built on Payload CMS v3",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^18.20.2 || >=20.9.0"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
+    "devsafe": "rimraf .next && cross-env NODE_OPTIONS=--no-deprecation next dev",
+    "build": "cross-env NODE_OPTIONS=--no-deprecation next build",
+    "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
+    "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
+    "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
+    "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
+    "migrate:create": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:create",
+    "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
+    "migrate:status": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:status",
+    "migrate:fresh": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:fresh",
+    "seed": "cross-env NODE_OPTIONS=--no-deprecation tsx ./src/seed/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.60.0",
+    "@payloadcms/next": "3.60.0",
+    "@payloadcms/plugin-multi-tenant": "3.60.0",
+    "@payloadcms/richtext-lexical": "3.60.0",
+    "@payloadcms/ui": "3.60.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "graphql": "^16.9.0",
+    "next": "15.2.3",
+    "payload": "3.60.0",
+    "qs-esm": "7.0.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "sharp": "0.32.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.54.1",
+    "@tailwindcss/postcss": "^4.3.1",
+    "@types/node": "^22.10.0",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "@typescript-eslint/eslint-plugin": "8.26.1",
+    "@typescript-eslint/parser": "8.26.1",
+    "cross-env": "^7.0.3",
+    "eslint": "9.22.0",
+    "postcss": "^8.5.15",
+    "rimraf": "^6.0.1",
+    "tailwindcss": "^4.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "5.7.3"
+  }
+}

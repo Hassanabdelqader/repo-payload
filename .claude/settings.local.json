@@ -1,19 +1,21 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:payloadcms.com)",
-      "WebSearch",
-      "mcp__playwright",
       "Read(*)",
       "Edit(*)",
       "Write(*)",
-      "Bash(npm:*)",
-      "Bash(npx:*)",
-      "Bash(node:*)",
-      "Bash(payload:*)",
-      "Bash(git:*)"
+      "Bash(*)",
+      "PowerShell(*)",
+      "WebFetch(*)",
+      "WebSearch",
+      "mcp__playwright"
+    ],
+    "additionalDirectories": [
+      "C:/Users/Hasan/Desktop/Desktop Projects/payload"
     ]
   },
   "enableAllProjectMcpServers": true,
-  "enabledMcpjsonServers": ["playwright"]
+  "enabledMcpjsonServers": [
+    "playwright"
+  ]
 }

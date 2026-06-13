@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/*
+ * Public site (the `(app)` route group) styles only.
+ * Imported exclusively from `src/app/(app)/layout.tsx`, never from the
+ * Payload admin layout, so Tailwind's preflight reset and utilities never
+ * reach the admin panel.
+ */
+
+@theme {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
