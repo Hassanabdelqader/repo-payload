@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)",
+      "PowerShell(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "Browser(*)",
+      "Skill(run)",
+      "mcp__playwright__*",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_network_requests",
+      "mcp__playwright__browser_fill_form"
+    ],
+    "additionalDirectories": [
+      "/mnt/c/Users/habedalqader"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "playwright"
+  ]
+}
